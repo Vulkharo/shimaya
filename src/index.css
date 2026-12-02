@@ -1,0 +1,108 @@
+:root {
+  --shimaya-bg: #f8f5ef;
+  --shimaya-red: #dc3545;
+  --shimaya-red-hover: #bb2d3b;
+  --shimaya-dark: #141619;
+  --shimaya-cream-btn: #f9ecc9;
+  --shimaya-card-beige: #f6f1e7;
+}
+
+body {
+  background-color: var(--shimaya-bg);
+  color: #212529;
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  margin: 0;
+}
+
+.btn-shimaya {
+  background-color: var(--shimaya-red);
+  color: #fff;
+  border: none;
+  transition: transform 0.15s ease, background-color 0.2s ease;
+}
+
+.btn-shimaya:hover,
+.btn-shimaya:focus {
+  background-color: var(--shimaya-red-hover);
+  color: #fff;
+  transform: translateY(-1px);
+}
+
+.btn-shimaya-cream {
+  background-color: var(--shimaya-cream-btn);
+  color: #212529;
+  font-weight: 600;
+  border: none;
+}
+
+.btn-shimaya-cream:hover {
+  background-color: #f3dfaa;
+  color: #212529;
+}
+
+.shimaya-shadow {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.gallery-main-img {
+  height: 360px;
+  object-fit: cover;
+  width: 100%;
+  border-radius: 16px;
+}
+
+.gallery-sub-img {
+  height: 172px;
+  object-fit: cover;
+  width: 100%;
+  border-radius: 14px;
+}
+
+/* Tarjeta superpuesta para móvil */
+@media (max-width: 767.98px) {
+  .mobile-hero-card {
+    margin-top: -28px;
+    border-top-left-radius: 24px;
+    border-top-right-radius: 24px;
+    background-color: #fff;
+    position: relative;
+    z-index: 2;
+  }
+
+  .mobile-sticky-bar {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: #fff;
+    padding: 12px 16px;
+    box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.08);
+    z-index: 1030;
+  }
+
+  body {
+    padding-bottom: 76px;
+  }
+}
+
+/* Grilla del Calendario Admin */
+.calendar-grid-table th,
+.calendar-grid-table td {
+  min-width: 115px;
+  vertical-align: middle;
+  height: 54px;
+}
+
+.reservation-chip {
+  cursor: pointer;
+  border-radius: 6px;
+  padding: 4px 8px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.reservation-chip:hover {
+  transform: scale(1.02);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
